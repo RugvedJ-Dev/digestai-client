@@ -220,7 +220,7 @@ export const HeroNews = () => {
           className="bg-white w-fit mx-auto text-black px-1.5 py-1 rounded-full inline-flex items-center gap-2 shadow-lg shadow-blue-500/20 border-2 border-white"
         >
           <span className="text-sm font-medium">
-            New day,New digest.
+            New day , New digest.
           </span>
         </TimelineAnimation>
 
